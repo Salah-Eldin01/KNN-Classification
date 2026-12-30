@@ -12,7 +12,7 @@ An end-to-end Machine Learning classification pipeline using **K-Nearest Neighbo
   * Smallest class: `BOMBAY` — 522 samples (**3.84%**)
   * Because of this imbalance, **Stratified Splitting** (`stratify=y`) and **Weighted F1-score** were used alongside Accuracy.
 
-![Class Distribution](images/class_distribution.png)
+![Class Distribution](class_distribution.png)
 
 ## 2. Data Exploration & Preprocessing
 
@@ -46,7 +46,7 @@ Using the **80/20** scaled split:
 * **Optimal $K$:** **`K = 14`** achieved the highest accuracy of **`91.84%`**.
 * **Justification:** Low values ($K = 1, 2$) suffered from overfitting and noise sensitivity (`~88%`), while $K = 14$ provided the best bias-variance balance before performance plateaued/declined at higher $K$ values.
 
-![Accuracy vs K Value](images/accuracy_vs_k.png)
+![Accuracy vs K](accuracy_vs_k.png)
 
 ### Euclidean vs. Manhattan Distance (at $K = 14$)
 
@@ -61,7 +61,7 @@ Using the **80/20** scaled split:
 
 Evaluating the best-performing model (**KNN with $K = 14$, Euclidean distance, `StandardScaler`, 80/20 split**):
 
-![Confusion Matrix](images/confusion_matrix.png)
+![Confusion Matrix](confusion_matrix.png)
 
 * **Overall Accuracy:** `92%` (on 2,119 test samples)
 * **Macro & Weighted F1-Score:** `0.92`
